@@ -1,1 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="520" viewBox="0 0 1000 520" role="img" aria-labelledby="title desc">
+<title id="title">About Ankit Yadav</title>
+<desc id="desc">A modern black and gold profile card for Ankit Yadav, .NET full stack developer.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#080b12"/><stop offset="1" stop-color="#17140d"/></linearGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f7d879"/><stop offset="1" stop-color="#b88728"/></linearGradient>
+  <linearGradient id="orb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b2d12"/><stop offset="1" stop-color="#15100a"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity=".35"/></filter>
+  <style>
+    text{font-family:Segoe UI,Arial,Helvetica,sans-serif}
+    .muted{fill:#b9b5aa}.white{fill:#f7f4ec}.goldText{fill:#e8c46a}
+    .small{font-size:14px;letter-spacing:1.4px;font-weight:700}
+    .body{font-size:17px;font-weight:500}
+    .label{font-size:12px;letter-spacing:1.5px;font-weight:700;fill:#c7a858}
+    .fade{opacity:1}
+    @keyframes appear{to{opacity:1}}
+  </style>
+</defs>
+<rect width="1000" height="520" rx="24" fill="url(#bg)"/>
+<rect x="1" y="1" width="998" height="518" rx="23" fill="none" stroke="#80652c" stroke-opacity=".55"/>
+<circle cx="930" cy="55" r="125" fill="#b88728" opacity=".06"/>
+<circle cx="930" cy="55" r="85" fill="none" stroke="#d8b65d" stroke-opacity=".13"/>
+<rect x="38" y="38" width="6" height="58" rx="3" fill="url(#gold)"/>
+<text x="62" y="59" class="goldText small">PROFILE / 01</text>
+<text x="62" y="91" class="white" font-size="31" font-weight="750">About Me</text>
+<text x="960" y="66" text-anchor="end" class="muted" font-size="13">DELHI, INDIA  ·  🇮🇳</text>
 
+<!-- identity panel -->
+<g filter="url(#shadow)">
+  <rect x="38" y="125" width="250" height="300" rx="18" fill="url(#orb)" stroke="#80652c" stroke-opacity=".55"/>
+</g>
+<circle cx="163" cy="218" r="67" fill="#0c0d10" stroke="url(#gold)" stroke-width="2"/>
+<circle cx="163" cy="218" r="57" fill="none" stroke="#d7b75f" stroke-opacity=".3" stroke-dasharray="3 7"/>
+<text x="163" y="232" text-anchor="middle" font-size="42" font-weight="800" fill="#f0d17a">AY</text>
+<text x="163" y="324" text-anchor="middle" class="white" font-size="23" font-weight="750">Ankit Yadav</text>
+<text x="163" y="351" text-anchor="middle" class="goldText" font-size="14" font-weight="600">.NET FULL STACK DEVELOPER</text>
+<line x1="88" y1="373" x2="238" y2="373" stroke="#b18a3b" stroke-opacity=".5"/>
+<text x="163" y="399" text-anchor="middle" class="muted" font-size="13">Building practical software</text>
+
+<!-- details -->
+<g class="fade" style="animation-delay:.15s">
+  <text x="330" y="151" class="label">WHAT I DO</text>
+  <text x="330" y="181" class="white body">Developing ERP, CRM, inventory and logistics solutions</text>
+  <text x="330" y="207" class="white body">with .NET, APIs and database-driven architecture.</text>
+</g>
+<g class="fade" style="animation-delay:.35s">
+  <text x="330" y="253" class="label">CURRENTLY BUILDING</text>
+  <text x="330" y="282" class="white body" font-weight="700">Bizsol ERP &amp; Logistics Management System</text>
+</g>
+<g class="fade" style="animation-delay:.55s">
+  <text x="330" y="328" class="label">EXPLORING</text>
+  <text x="330" y="356" class="white body">Kubernetes  ·  Cloud Architecture  ·  System Design</text>
+</g>
+<g class="fade" style="animation-delay:.75s">
+  <text x="330" y="402" class="label">TECH I WORK WITH</text>
+  <text x="330" y="430" class="white body">C# / .NET  ·  SQL Server  ·  JavaScript  ·  REST APIs</text>
+</g>
+
+<!-- footer project strip -->
+<rect x="38" y="455" width="924" height="42" rx="11" fill="#211b0e" stroke="#8d6c2d" stroke-opacity=".65"/>
+<circle cx="62" cy="476" r="5" fill="#e5c36c"/>
+<text x="80" y="482" class="goldText" font-size="14" font-weight="700">FUN FACT</text>
+<text x="170" y="482" class="white" font-size="14">Cricket fan</text>
+<text x="940" y="482" text-anchor="end" class="muted" font-size="13">✉  Ankityadavfzd2002@gmail.com</text>
+</svg>
