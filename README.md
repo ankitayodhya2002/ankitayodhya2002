@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:58a6ff&height=140&section=header&text=Ankit%20Yadav&fontColor=ffffff&fontSize=46&fontAlignY=40&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff9a44,50:fc6076,100:b5179e&height=140&section=header&text=Ankit%20Yadav&fontColor=ffffff&fontSize=46&fontAlignY=40&animation=twinkling" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&height=40&lines=Full+Stack+Developer+%F0%9F%92%BB;Building+Bizsol+ERP+%26+Logistics+System+%F0%9F%9A%9A;Python+%7C+.NET+%7C+Angular+%7C+Django;Cricket+Lover+%F0%9F%8F%8F" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=FC6076&center=true&vCenter=true&width=650&height=40&lines=Full+Stack+Developer+%F0%9F%92%BB;Building+Bizsol+ERP+%26+Logistics+System+%F0%9F%9A%9A;Python+%7C+.NET+%7C+Angular+%7C+Django;Cricket+Lover+%F0%9F%8F%8F" alt="Typing SVG" />
 
 <a href="mailto:Ankityadavfzd2002@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/ankitayodhya2002"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>
-<img src="https://komarev.com/ghpvc/?username=ankitayodhya2002&label=Views&color=58A6FF&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=ankitayodhya2002&label=Views&color=FC6076&style=for-the-badge"/>
 
 </div>
 
@@ -41,10 +41,10 @@
 
 ### 📊 GitHub Stats
 <p align="center">
-  <img src="https://img.shields.io/github/followers/ankitayodhya2002?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=58A6FF&labelColor=0d1117"/>
+  <img src="https://img.shields.io/github/followers/ankitayodhya2002?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=FC6076&labelColor=0d1117"/>
 </p>
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ankitayodhya2002&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=ankitayodhya2002&background=2D0A31&ring=FC6076&fire=FF9A44&currStreakNum=FFFFFF&sideNums=FFB3C6&currStreakLabel=FC6076&sideLabels=FF9A9E&dates=FFD1DC&hide_border=true" />
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:58a6ff&height=90&section=footer&animation=twinkling" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff9a44,50:fc6076,100:b5179e&height=90&section=footer&animation=twinkling" width="100%"/>
